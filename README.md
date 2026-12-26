@@ -1,7 +1,5 @@
-# Morrowe
- 
 <p align="center">
-  <img src="public/brand/logo-compact-on-light.png" alt="Morrowe logo" width="220" />
+  <img src="public/brand/logo-compact-on-light.png" alt="Morrowe logo" width="270" />
 </p>
  
 <h3 align="center">Thoughtful essentials for everyday living.</h3>

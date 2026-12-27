@@ -12,8 +12,6 @@
   <a href="https://github.com/omarasim6/Morrowe/issues">Report an issue</a>
 </p>
  
----
- 
 ## Overview
  
 Morrowe is a university project built with Next.js. Visitors can explore five reusable products, manage a cart, try a simulated checkout and follow a demo order.
